@@ -17,7 +17,7 @@ and DELETE ALL MIGRATIONS FILES FROM THE MIGRATIONS FOLDER IF STARTING WITH NEW 
 
 then make migrations:    
 ```
-$ python manage.py makemigrations Ashbourn
+$ python manage.py makemigrations 
 $ python manage.py migrate
 ```    
 if those don't work then try this one to sync the db:    
